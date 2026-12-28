@@ -1,5 +1,3 @@
-# IACT-Integrative-Associative-Cognition-Theory-
-IACT (Integrative Associative Cognition Theory) — ވިސްނުމާއި ސިކުނޑީގެ ތިއަރީ | Cognitive Theory | نظرية الإدراك الترابطي | 整合联想认知理论 | Teoría Cognitiva | Théorie Cognitive | Kognitionstheorie | 統合連想認知理論 | Теория познания | Teoria Cognitiva | 통합 연상 인지 이론
 <p align="center">
   <a href="./translations/README.dv.md"><b>ދިވެހި</b></a> ·
   <a href="./README.md"><b>English</b></a> ·
